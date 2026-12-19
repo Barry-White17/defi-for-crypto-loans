@@ -1,4 +1,6 @@
-# Sample Hardhat Project: DeFi for Crypto loans
+# DeFi for Crypto loans
+
+A full-stack build for loaning crypto
 
 # Link to vercel deployed frontend
 https://defi-for-crypto-loans.vercel.app
